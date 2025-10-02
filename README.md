@@ -1,1 +1,1 @@
-# laser-maze-app
+# Laser Maze
